@@ -18,7 +18,7 @@ num_classes: 10
 
 # Training settings
 batch_size: 1024  # Further reduced for memory efficiency with larger model
-num_epochs: 150
+num_epochs: 100
 eval_every: 10  # Evaluate every N epochs
 
 # AdamW Optimizer settings (LR scaled down for smaller batch size)

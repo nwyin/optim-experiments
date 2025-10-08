@@ -18,7 +18,7 @@ num_classes: 10
 
 # Training settings
 batch_size: 4096  # Optimized for this batch size
-num_epochs: 3
+num_epochs: 100
 eval_every: 10  # Evaluate every N epochs
 
 # Muon Optimizer settings (optimized via LR sweep)
