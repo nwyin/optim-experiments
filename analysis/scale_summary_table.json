@@ -1,0 +1,278 @@
+{
+  "small": {
+    "adamw": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 317.8791678771973,
+        "std": 0.4485858288454675
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 67.94911777119765,
+        "std": 0.11921625571458852
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8661447867075603,
+        "std": 0.0011817985792740883
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.07125555484776093,
+        "std": 0.0006134488969477929
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.5779689537395131,
+        "std": 0.008813488138640555
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.02029570489444516,
+        "std": 0.0006127139255028641
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.5903367432410066,
+        "std": 0.016203159344431416
+      }
+    },
+    "muon": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 322.42433695983885,
+        "std": 0.18731195871669265
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 71.69493961293294,
+        "std": 0.04784266566605116
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8753371283213298,
+        "std": 0.000484554912580629
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.0848440020274029,
+        "std": 0.0003464440737099594
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.31553711089220915,
+        "std": 0.001873575722566983
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.028176210725849322,
+        "std": 0.0002999212700006541
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.1983666854013096,
+        "std": 0.0020138912149304028
+      }
+    },
+    "sgd": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 331.0436739959717,
+        "std": 0.3385762803485388
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 71.85681888789705,
+        "std": 0.1543205796670889
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8986808415730794,
+        "std": 0.0008238558605786377
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.0764864302645848,
+        "std": 0.0005360747529081702
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.33327640863982116,
+        "std": 0.004823364166533179
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.03526065837930549,
+        "std": 0.0017672349176537938
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.2651471773230217,
+        "std": 0.0030173531878635376
+      }
+    }
+  },
+  "tiny": {
+    "muon": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 162.1591581954956,
+        "std": 0.27897197064478796
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 35.47733200614889,
+        "std": 0.1552921574496112
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8793460020701092,
+        "std": 0.001453567554377645
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.08798984746910285,
+        "std": 0.0022254988283800553
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.43348607946525924,
+        "std": 0.01339679040609869
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.01814967741681771,
+        "std": 0.0006055935977454543
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.3464645963907242,
+        "std": 0.023076090944230607
+      }
+    },
+    "sgd": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 162.25482267761228,
+        "std": 0.740315733123598
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 35.60715945657323,
+        "std": 0.1799954545829145
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8796470045725504,
+        "std": 0.0038021873879726816
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.08903304088160582,
+        "std": 0.0020780278719882165
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.3288281364874406,
+        "std": 0.008677788519387173
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.037166829871183096,
+        "std": 0.004322581740963091
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.2693032558262348,
+        "std": 0.0055209529376153
+      }
+    },
+    "adamw": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 156.49220359039307,
+        "std": 0.10292698711611308
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 32.99784984148132,
+        "std": 0.06158385892463158
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8517281347910564,
+        "std": 0.0005387203281992242
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.07566321809146302,
+        "std": 0.0007367598849407873
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.45557478184049777,
+        "std": 0.003583932100880565
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.021341509356756102,
+        "std": 0.00015699684437090432
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.4334182341261344,
+        "std": 0.006156511256713713
+      }
+    }
+  },
+  "medium": {
+    "adamw": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 442.0004537177808,
+        "std": 0.29174812295423436
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 83.87858375027838,
+        "std": 0.06867298704564703
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8927094208110462,
+        "std": 0.0005697200609319256
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.06985738122865862,
+        "std": 0.00013073554346514578
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.543530492831583,
+        "std": 0.00514019067566324
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.017277072019211644,
+        "std": 0.00010363167190808914
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.5223884513320989,
+        "std": 0.007230124161078364
+      }
+    },
+    "sgd": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 454.2442531643492,
+        "std": 0.04946799033419944
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 86.42153189727541,
+        "std": 0.034387844145657806
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.9155925821535515,
+        "std": 0.00010162384389321902
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.07048381428161778,
+        "std": 0.0001885376091822973
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.3437549484919195,
+        "std": 0.0019309519174216044
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.03126708057339061,
+        "std": 0.0006362879327368985
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.27608375112998157,
+        "std": 0.0015184009716611617
+      }
+    },
+    "muon": {
+      "weight_effective_rank_mean_across_seeds": {
+        "mean": 439.66701979781647,
+        "std": 0.1380815457054396
+      },
+      "weight_effective_rank_std_across_seeds": {
+        "mean": 86.26724059709078,
+        "std": 0.07203750256166025
+      },
+      "weight_effective_rank_relative_mean_across_seeds": {
+        "mean": 0.8863980078697203,
+        "std": 0.00026792780553251016
+      },
+      "weight_effective_rank_relative_std_across_seeds": {
+        "mean": 0.07983983563644906,
+        "std": 0.00026749339737941566
+      },
+      "activation_magnitude_mean_across_seeds": {
+        "mean": 0.28089584716378824,
+        "std": 0.0013751548282071695
+      },
+      "activation_sparsity_mean_across_seeds": {
+        "mean": 0.03706242564351183,
+        "std": 0.0004883978361165749
+      },
+      "activation_variance_mean_across_seeds": {
+        "mean": 0.17117199081519285,
+        "std": 0.0010330167651912252
+      }
+    }
+  }
+}

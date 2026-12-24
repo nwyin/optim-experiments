@@ -1,0 +1,11 @@
+{
+  "final_train_loss": 0.08191008120775223,
+  "final_train_acc": 97.14666666666666,
+  "best_val_acc": 77.18,
+  "final_test_loss": 1.0744296312332153,
+  "final_test_acc": 77.12,
+  "total_epochs": 150,
+  "optimizer": "sgd",
+  "learning_rate": 0.05,
+  "seed": 456
+}

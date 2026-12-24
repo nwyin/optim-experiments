@@ -9,13 +9,29 @@ import torchvision.transforms as transforms
 def get_cifar10_dataloaders(config):
     """
     Create deterministic CIFAR-10 dataloaders with train/val split
+    
+    Automatically adjusts num_workers based on batch_size to prevent deadlocks
 
     Returns: train_loader, val_loader, test_loader
     """
     data_dir = config["data_dir"]
     batch_size = config["batch_size"]
-    num_workers = config["num_workers"]
+    base_num_workers = config["num_workers"]
     train_val_split = config["train_val_split"]
+    
+    # Adjust num_workers based on batch_size to prevent deadlocks
+    # Smaller batch sizes = more iterations = higher deadlock risk
+    if batch_size <= 1024:
+        # For medium/large models with small batch sizes, reduce workers
+        num_workers = min(base_num_workers, 4)
+    elif batch_size <= 2048:
+        # For small models, moderate reduction
+        num_workers = min(base_num_workers, 6)  
+    else:
+        # For tiny models with large batch sizes, use full workers
+        num_workers = base_num_workers
+    
+    print(f"Batch size: {batch_size}, Using {num_workers} workers (base: {base_num_workers})")
 
     mean = [0.4914, 0.4822, 0.4465]
     std = [0.2023, 0.1994, 0.2010]
@@ -55,11 +71,21 @@ def get_cifar10_dataloaders(config):
     val_dataset = torchvision.datasets.CIFAR10(root=data_dir, train=True, download=False, transform=test_transform)
     val_subset = Subset(val_dataset, val_indices)
 
-    train_loader = DataLoader(train_subset, batch_size=batch_size, shuffle=True, num_workers=num_workers, pin_memory=True)
+    # Deadlock prevention: persistent workers keep processes alive between epochs
+    dataloader_kwargs = {
+        'batch_size': batch_size,
+        'num_workers': num_workers, 
+        'pin_memory': True,  # Always pin memory
+        'persistent_workers': num_workers > 0,  # Enable persistent workers when using multiprocessing
+    }
+    
+    print(f"DataLoader config: num_workers={num_workers}, pin_memory=True, persistent_workers={num_workers > 0}")
 
-    val_loader = DataLoader(val_subset, batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=True)
+    train_loader = DataLoader(train_subset, shuffle=True, **dataloader_kwargs)
 
-    test_loader = DataLoader(test_dataset, batch_size=batch_size, shuffle=False, num_workers=num_workers, pin_memory=True)
+    val_loader = DataLoader(val_subset, shuffle=False, **dataloader_kwargs)
+
+    test_loader = DataLoader(test_dataset, shuffle=False, **dataloader_kwargs)
 
     print(f"Dataset loaded: {len(train_subset)} train, {len(val_subset)} val, {len(test_dataset)} test")
     print(f"Split indices saved to: {split_path}")

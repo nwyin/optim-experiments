@@ -11,8 +11,8 @@
 set -e  # Exit on any error
 
 # Configuration
-DEFAULT_SCALES=("tiny" "small" "medium")
-ALL_OPTIMIZERS=("sgd" "adamw" "muon")
+DEFAULT_SCALES=("medium")
+ALL_OPTIMIZERS=("adamw" "muon")
 DEFAULT_SEED=42
 
 # Parse command line arguments

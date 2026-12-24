@@ -191,8 +191,12 @@ runs/
 wandb/
 mlruns/
 .neptune/
-analysis/
-checkpoint_analysis/
+analysis/*
+!analysis/*.png
+!analysis/*summary_table.json
+checkpoint_analysis/*
+!checkpoint_analysis/*.png
+!checkpoint_analysis/evolution_results.json
 temp/
 
 # Temporary files
